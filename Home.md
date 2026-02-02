@@ -43,7 +43,7 @@ SnapAgent 백엔드가 어떤 흐름으로 동작하는지 한 눈에 볼 수 �
 왜 ECS Fargate를 선택했고,  
 어떤 기준으로 네트워크와 보안을 구성했는지를 다룹니다.
 
-- [AWS Infrastructure](AWS-Infrastructure)
+- [AWS-Infrastructure](AWS-Infrastructure)
 
 ---
 
