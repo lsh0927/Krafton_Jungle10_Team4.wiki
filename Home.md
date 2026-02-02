@@ -31,7 +31,7 @@ SnapAgent는 RAG 기반 AI 플랫폼 백엔드로,
 이 Wiki는 **“무엇을 썼는지”보다 “왜 그렇게 했는지”를 이해할 수 있도록** 구성되어 있습니다.  
 아래 순서로 읽는 것을 권장합니다.
 
-### 1️⃣ Architecture Overview
+### Architecture Overview
 서비스 전체 구조와 주요 컴포넌트의 역할을 설명합니다.  
 SnapAgent 백엔드가 어떤 흐름으로 동작하는지 한 눈에 볼 수 있습니다.
 
@@ -39,7 +39,7 @@ SnapAgent 백엔드가 어떤 흐름으로 동작하는지 한 눈에 볼 수 �
 
 ---
 
-### 2️⃣ Infrastructure & Runtime
+### Infrastructure & Runtime
 왜 ECS Fargate를 선택했고,  
 어떤 기준으로 네트워크와 보안을 구성했는지를 다룹니다.
 
@@ -47,7 +47,7 @@ SnapAgent 백엔드가 어떤 흐름으로 동작하는지 한 눈에 볼 수 �
 
 ---
 
-### 3️⃣ Request & Data Flow
+### Request & Data Flow
 사용자 요청이 들어와서 처리되고,  
 비동기 작업이 어떻게 분리되어 동작하는지를 설명합니다.
 
@@ -55,15 +55,7 @@ SnapAgent 백엔드가 어떤 흐름으로 동작하는지 한 눈에 볼 수 �
 
 ---
 
-### 4️⃣ Cost & Performance Optimization
-운영 과정에서 가장 큰 고민이었던  
-**비용과 성능을 어떻게 균형 있게 가져갔는지**를 정리합니다.
-
-- [Caching & Cost Optimization](Caching-and-Cost-Optimization)
-
----
-
-### 5️⃣ Deployment & Operations
+### Deployment & Operations
 실제 배포와 운영 과정에서  
 어떤 기준으로 무중단 배포와 장애 대응을 진행했는지를 다룹니다.
 
@@ -71,7 +63,7 @@ SnapAgent 백엔드가 어떤 흐름으로 동작하는지 한 눈에 볼 수 �
 
 ---
 
-### 6️⃣ Design Decisions (Decision Log)
+### Design Decisions (Decision Log)
 위의 모든 선택이 **어떤 고민과 판단 끝에 내려졌는지**를  
 스토리 형태로 정리한 문서입니다.
 
