@@ -33,7 +33,6 @@ SnapAgent는 노코드 기반 AI Agent 제작 서비스로,
 
 ### Architecture Overview
 서비스 전체 구조와 주요 컴포넌트의 역할을 설명합니다.  
-SnapAgent 백엔드가 어떤 흐름으로 동작하는지 한 눈에 볼 수 있습니다.
 
 - [Architecture Overview](Architecture-Overview)
 
@@ -66,8 +65,6 @@ SnapAgent 백엔드가 어떤 흐름으로 동작하는지 한 눈에 볼 수 �
 위의 모든 선택이 **어떤 고민과 판단 끝에 내려졌는지**를  
 스토리 형태로 정리한 문서입니다.
 
-이 Wiki의 핵심 문서이며,  
-SnapAgent 백엔드 설계의 맥락을 가장 잘 설명합니다.
 
 - [Decision Log](Decision-Log)
 
